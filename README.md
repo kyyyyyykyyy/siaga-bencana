@@ -153,3 +153,4 @@ Proyek ini dilisensikan di bawah **MIT License**. Kami sangat terbuka untuk kont
 
 **Technology for Humanity.** Dibuat dengan ❤️ untuk Indonesia yang lebih tangguh.
 
+"# siaga-bencana" 
